@@ -14,7 +14,7 @@
     <link rel="stylesheet" type="text/css" href="${css}" />
 </head>
 <body>
-    <env self_id="${self}" nickname="${client.nickname}" c2c="${type === "u" ? 1 : 0}" target_id="${uin}" temp="0" path="${path}">
+    <env self_id="${self}" nickname="${nickname}" c2c="${type === "u" ? 1 : 0}" target_id="${uin}" temp="0" path="${path}">
     <script src="${js}"></script>
 </body>
 </html>
