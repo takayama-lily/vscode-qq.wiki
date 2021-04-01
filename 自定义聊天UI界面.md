@@ -29,7 +29,7 @@ env中是一些环境变量
 `c2c`: 私聊为1群聊为0  
 `target_id`: 对方账号或群号  
 `temp`: 临时会话为1否则为0  
-`path`: assets文件夹的绝对路径，可以用来获得表情图片
+`path`: assets文件夹的绝对路径，可以用来获得表情图片。(要加载本地图片只能通过此path，无法使用文件路径)
 
 在JavaScript中通过vscode.postMessage方法与vscode通信，来接收和发送消息，以及调用api。  
 可以制作自己的app了。制作文档暂无，可参考[default-theme](https://github.com/takayama-lily/vscode-qq/tree/master/assets/default-theme)
