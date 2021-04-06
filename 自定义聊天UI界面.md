@@ -32,4 +32,3 @@ env中是一些环境变量
 
 在JavaScript中通过vscode.postMessage方法与vscode通信，来接收和发送消息，以及调用api。  
 可以制作自己喜欢的界面。制作文档暂无，可参考[default-theme](https://github.com/takayama-lily/vscode-qq/tree/master/assets/default-theme)和[console-theme](https://github.com/takayama-lily/vscode-qq/tree/master/assets/console-theme)  
-(希望可以吸纳优秀的主题。请务必PR！
